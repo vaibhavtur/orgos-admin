@@ -67,7 +67,7 @@ function Orders() {
 
             let response =
                 await fetch(
-                    "http://localhost:5000/api/admin/orders",
+                    "https://orgos-backend-545t.onrender.com/api/admin/orders",
                     {
                         method: "GET",
                         headers: {
@@ -181,7 +181,7 @@ function Orders() {
 
             let response =
                 await fetch(
-                    `http://localhost:5000/api/admin/orders/${orderId}/status`,
+                    `https://orgos-backend-545t.onrender.com/api/admin/orders/${orderId}/status`,
                     {
                         method: "PATCH",
                         headers: {
@@ -322,7 +322,7 @@ function Orders() {
 
         return image.startsWith("http")
             ? image
-            : `http://localhost:5000${image}`;
+            : `https://orgos-backend-545t.onrender.com${image}`;
 
     };
 
