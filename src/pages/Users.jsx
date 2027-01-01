@@ -69,7 +69,7 @@ function Users() {
 
             let response =
                 await fetch(
-                    "http://localhost:5000/api/admin/users",
+                    "https://orgos-backend-545t.onrender.com/api/admin/users",
                     {
                         method: "GET",
 
@@ -185,7 +185,7 @@ function Users() {
 
             let response =
                 await fetch(
-                    `http://localhost:5000/api/admin/users/${userId}/${endpoint}`,
+                    `https://orgos-backend-545t.onrender.com/api/admin/users/${userId}/${endpoint}`,
                     {
                         method: "PUT",
 
