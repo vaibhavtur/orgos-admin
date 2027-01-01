@@ -68,7 +68,7 @@ function Vendors() {
 
             let response =
                 await fetch(
-                    "http://localhost:5000/api/admin/vendors",
+                    "https://orgos-backend-545t.onrender.com/api/admin/vendors",
                     {
                         method: "GET",
 
@@ -186,7 +186,7 @@ function Vendors() {
 
             let response =
                 await fetch(
-                    `http://localhost:5000/api/admin/vendors/${vendorId}/${endpoint}`,
+                    `https://orgos-backend-545t.onrender.com/api/admin/vendors/${vendorId}/${endpoint}`,
                     {
                         method: "PUT",
 
