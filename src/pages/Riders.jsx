@@ -112,7 +112,7 @@ function Riders() {
                     ),
 
                     fetch(
-                        "http://localhost:5000/api/admin/deliveries",
+                        "https://orgos-backend-545t.onrender.com/api/admin/deliveries",
                         {
                             method: "GET",
                             headers: authHeaders()
