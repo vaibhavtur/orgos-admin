@@ -224,7 +224,7 @@ function Dashboard() {
 
             let response =
                 await fetch(
-                    "http://localhost:5000/api/admin/dashboard/stats",
+                    "https://orgos-backend-545t.onrender.com/api/admin/dashboard/stats",
                     {
                         method: "GET",
 
@@ -315,7 +315,7 @@ function Dashboard() {
 
                 let response =
                     await fetch(
-                        "http://localhost:5000/api/admin/recent-registrations",
+                        "https://orgos-backend-545t.onrender.com/api/admin/recent-registrations",
                         {
                             method: "GET",
 
