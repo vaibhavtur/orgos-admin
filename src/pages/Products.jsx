@@ -98,7 +98,7 @@ function Products() {
 
             let response =
                 await fetch(
-                    "http://localhost:5000/api/admin/products",
+                    "https://orgos-backend-545t.onrender.com/api/admin/products",
                     {
                         method: "GET",
 
@@ -350,7 +350,7 @@ function Products() {
             setImagePreview(
                 product.image.startsWith("http")
                     ? product.image
-                    : `http://localhost:5000${product.image}`
+                    : `https://orgos-backend-545t.onrender.com${product.image}`
             );
 
         } else {
@@ -510,9 +510,9 @@ function Products() {
             let url =
                 editingProduct
 
-                    ? `http://localhost:5000/api/admin/products/${editingProduct.product_id}`
+                    ? `https://orgos-backend-545t.onrender.com/api/admin/products/${editingProduct.product_id}`
 
-                    : "http://localhost:5000/api/admin/products";
+                    : "https://orgos-backend-545t.onrender.com/api/admin/products";
 
 
             let method =
@@ -642,7 +642,7 @@ function Products() {
 
             let response =
                 await fetch(
-                    `http://localhost:5000/api/admin/products/${productId}`,
+                    `https://orgos-backend-545t.onrender.com/api/admin/products/${productId}`,
                     {
                         method: "DELETE",
 
@@ -724,7 +724,7 @@ function Products() {
 
             let response =
                 await fetch(
-                    `http://localhost:5000/api/admin/products/${productId}/status`,
+                    `https://orgos-backend-545t.onrender.com/api/admin/products/${productId}/status`,
                     {
                         method: "PUT",
 
@@ -840,7 +840,7 @@ function Products() {
         }
 
 
-        return `http://localhost:5000${image}`;
+        return `https://orgos-backend-545t.onrender.com${image}`;
 
     };
 
